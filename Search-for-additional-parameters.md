@@ -37,6 +37,6 @@ P.S. Для умеющих програмировать и желающих пр
 # Анализируем страницу через отладчик Chrome
 Запускаем браузер заходим на страницу личного кабинета и перед тем как ввести логин и пароль нажимаем F12  
 Откроется дополнительное окно DevTools (если вместо того чтобы открыться в отдельном окне, открылось просто как часть окна - нажмите на три точки в районе правого верхнего угла и выберите перенести в отдельное окно)  
-![DevToolsSeparateWindpow](https://raw.githubusercontent.com/wiki/artyl/mbplugin/DevToolsSeparateWindpow.png)  
+![DevToolsSeparateWindpow](https://raw.githubusercontent.com/wiki/artyl/mbplugin/image/DevToolsSeparateWindpow.png)  
 
 
