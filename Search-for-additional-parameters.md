@@ -40,7 +40,7 @@ P.S. Для умеющих программировать и желающих п
 Откроется дополнительное окно DevTools (если вместо того чтобы открыться в отдельном окне, открылось просто как часть окна - нажмите на три точки в районе правого верхнего угла и выберите перенести в отдельное окно)  
 Переключаемся на закладку Сеть
 В процессе поиска включаем здравый смысл - если мы ищем тариф, то рядом с искомым будет написано Tarif или синоним их английского языка, ну идея примерно понятна.  
-![FFDevToolsSeparateWindpow](https://raw.githubusercontent.com/wiki/artyl/mbplugin/image/FFDevToolsSeparateWindpow.png)  
+[[/image/FFDevToolsSeparateWindpow.png]]  
 Далее логинимся в личный кабинет и пытаемся попасть на страницу где отображается желаемая информация.  
 После того как в браузере увидели искомое - возвращаемся в DevTools и начинаем искать.   
 ![FFDevToolsCatchData1](https://raw.githubusercontent.com/wiki/artyl/mbplugin/image/FFDevToolsCatchData1.png)  
@@ -49,9 +49,9 @@ P.S. Для умеющих программировать и желающих п
 3. Я выбрал не очень удачный вариант - нашлось в нескольких местах, кликаеми раскрываем все 
 4. В отключенном режиме `Показать код` видно лучше
 5. Видим искомое
-![DevToolsCatchData2](https://raw.githubusercontent.com/wiki/artyl/mbplugin/image/DevToolsCatchData2.png)  
+[[/image/DevToolsCatchData2.png]]  
 Переключаемся на `Заголовки` и копируем искомый url `https://lk.mts.ru/api/login/userInfo`  
-![DevToolsCatchData3](https://raw.githubusercontent.com/wiki/artyl/mbplugin/image/DevToolsCatchData3.png)  
+[[/image/DevToolsCatchData3.png]]  
 Переключаемся на Ответ и копируем ответ в виде текста. Из текста заменяем все что не хотим показывать.  
 Url и текст - наша цель.  
 
@@ -60,11 +60,11 @@ Url и текст - наша цель.
 Откроется дополнительное окно DevTools (если вместо того чтобы открыться в отдельном окне, открылось просто как часть окна - нажмите на три точки в районе правого верхнего угла и выберите перенести в отдельное окно)  
 Переключаемся на закладку Сеть и включаем крыжик Сохранять журнал.   
 В процессе поиска включаем здравый смысл - если мы ищем тариф, то рядом с искомым будет написано Tarif или синоним их английского языка, ну идея примерно понятна.  
-![DevToolsSeparateWindpow](https://raw.githubusercontent.com/wiki/artyl/mbplugin/image/DevToolsSeparateWindpow.png)  
+[[/image/DevToolsSeparateWindpow.png]]  
 Далее логинимся в личный кабинет и пытаемся попасть на страницу где отображается желаемая информация.  
 После того как в браузере увидели искомое - возвращаемся в DevTools и начинаем искать.  
 После этого в DevTools нажимаем Ctlf-F и в поиске вбиваем желаемое:  
-![DevToolsCatchData1](https://raw.githubusercontent.com/wiki/artyl/mbplugin/image/DevToolsCatchData1.png)  
+[[/image/DevToolsCatchData1.png]]  
 1. В нашем примере Супер МТС 082013  
 2. Я выбрал не очень удачный вариант - нашлось в нескольких местах, для определенности найдем то-же самое место (видим что в url есть userinfo).
 3. вбиваем `userinfo` в поиск url 
@@ -73,7 +73,7 @@ Url и текст - наша цель.
 6. убеждаемся что в содержимом действительно есть искомое.
 ![DevToolsCatchData2](https://raw.githubusercontent.com/wiki/artyl/mbplugin/image/DevToolsCatchData2.png)  
 Копируем ссылку на страницу `https://lk.mts.ru/api/login/userInfo`  
-![DevToolsCatchData3](https://raw.githubusercontent.com/wiki/artyl/mbplugin/image/DevToolsCatchData3.png)  
+[[/image/DevToolsCatchData3.png]]  
 И содержимое страницы в виде текста. Из текста заменяем все что не хотим показывать.  
 Url и текст - наша цель.  
 
